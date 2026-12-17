@@ -1,0 +1,15 @@
+{
+  "best_params": {
+    "n_estimators": 1200,
+    "learning_rate": 0.01088302686702653,
+    "num_leaves": 32,
+    "min_child_samples": 79,
+    "subsample": 0.982300629052102,
+    "colsample_bytree": 0.5120296525467841,
+    "reg_lambda": 3.0693280684684874,
+    "reg_alpha": 2.2476374213084997,
+    "min_split_gain": 0.04261018635164374
+  },
+  "best_cv_pr_auc": 0.23753839483133748,
+  "n_trials": 40
+}

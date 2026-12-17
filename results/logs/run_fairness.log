@@ -1,0 +1,23 @@
+final model: catboost | operating threshold: 0.133
+   attribute            group      n  events  prevalence  roc_auc  pr_auc  tpr_recall    fpr  precision  selection_rate    ece  mean_pred  oe_ratio
+0       race        Caucasian  14891    1712       0.115    0.682   0.249       0.471  0.228      0.211           0.256  0.004      0.113     1.015
+1       race  AfricanAmerican   3725     436       0.117    0.659   0.225       0.456  0.240      0.201           0.265  0.010      0.113     1.040
+2       race         Hispanic    412      44       0.107    0.727   0.351       0.477  0.185      0.236           0.216  0.017      0.101     1.052
+3       race            Asian    138       7       0.051    0.794   0.173       0.429  0.122      0.158           0.138  0.037      0.086     0.587
+4       race            Other    306      26       0.085    0.739   0.259       0.462  0.175      0.197           0.199  0.025      0.105     0.808
+5     gender           Female  10859    1251       0.115    0.691   0.260       0.500  0.241      0.213           0.271  0.004      0.115     1.004
+6     gender             Male   9060    1016       0.112    0.667   0.221       0.425  0.208      0.205           0.233  0.010      0.109     1.030
+7        age              <50   3263     366       0.112    0.727   0.306       0.525  0.186      0.262           0.224  0.009      0.107     1.047
+8        age            50-64   7789     814       0.105    0.677   0.231       0.428  0.196      0.203           0.221  0.005      0.106     0.987
+9        age            65-79   4957     603       0.122    0.682   0.248       0.483  0.251      0.210           0.279  0.009      0.118     1.030
+10       age              80+   3910     484       0.124    0.628   0.208       0.467  0.288      0.186           0.310  0.006      0.121     1.023
+  attribute                 gap                     pair   value   ci_lo   ci_hi
+0      race             tpr_gap         Hispanic - Asian  0.0487 -0.3921  0.4845
+1      race             fpr_gap  AfricanAmerican - Asian  0.1178  0.0607  0.1714
+2      race  selection_rate_gap  AfricanAmerican - Asian  0.1276  0.0667  0.1839
+3    gender             tpr_gap            Female - Male  0.0744  0.0335  0.1145
+4    gender             fpr_gap            Female - Male  0.0325  0.0205  0.0442
+5    gender  selection_rate_gap            Female - Male  0.0380  0.0262  0.0499
+6       age             tpr_gap              <50 - 50-64  0.0971  0.0351  0.1601
+7       age             fpr_gap                80+ - <50  0.1020  0.0803  0.1234
+8       age  selection_rate_gap              80+ - 50-64  0.0899  0.0727  0.1065

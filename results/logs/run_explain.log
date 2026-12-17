@@ -1,0 +1,17 @@
+final model: catboost | max |p_reproduced - p_saved| = 0.00e+00
+shap matrix: (3000, 49) base: -2.2172
+SHAP vs permutation: rho=0.725, top10 overlap=7
+                     feature    feature_cn  mean_abs_shap  rank_shap
+36  discharge_disposition_id          出院去向       0.143808          1
+10     prior_inpatient_ratio        既往住院占比       0.113631          2
+6           number_inpatient        既往住院次数       0.082612          3
+45             diag1_chapter         主诊断章节       0.075945          4
+44                payer_code          支付方式       0.059536          5
+17       had_prior_inpatient         有既往住院       0.056971          6
+7           number_diagnoses          诊断个数       0.051800          7
+9     log_total_prior_visits  既往就诊总次数(log)       0.050851          8
+43         medical_specialty          主治专科       0.034042          9
+1         num_lab_procedures       实验室检查次数       0.032045         10
+11     prior_emergency_ratio        既往急诊占比       0.029667         11
+0           time_in_hospital          住院天数       0.028378         12
+Explain done. Case predicted risk: 0.8428482230326995

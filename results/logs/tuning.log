@@ -1,0 +1,7 @@
+[lgbm] best CV PR-AUC=0.2375 after 40 trials (511s)
+{'n_estimators': 1200, 'learning_rate': 0.01088302686702653, 'num_leaves': 32, 'min_child_samples': 79, 'subsample': 0.982300629052102, 'colsample_bytree': 0.5120296525467841, 'reg_lambda': 3.0693280684684874, 'reg_alpha': 2.2476374213084997, 'min_split_gain': 0.04261018635164374}
+[xgb] best CV PR-AUC=0.2399 after 25 trials (267s)
+{'n_estimators': 600, 'learning_rate': 0.010343766629531195, 'max_depth': 7, 'min_child_weight': 1, 'subsample': 0.8872598460279663, 'colsample_bytree': 0.6115626502717642, 'reg_lambda': 0.04196270381868456, 'reg_alpha': 0.8102528753677618, 'gamma': 0.00011133830554975145}
+        model  test_roc_auc  test_pr_auc  test_brier  test_ece  test_aece  recall_at_fpr10  f1_at_05  recall_at_05  precision_at_05  thr_f1_dev  f1_at_thr  recall_at_thr  precision_at_thr  pos_rate_pred_thr
+0  tuned_lgbm      0.683986     0.240509    0.095237  0.003338   0.005175         0.291134  0.027610      0.014116         0.627451    0.147038   0.292920       0.425232          0.223407           0.216627
+1   tuned_xgb      0.683620     0.238542    0.095364  0.004571   0.007204         0.288487  0.027598      0.014116         0.615385    0.132870   0.288353       0.475077          0.206996           0.261208

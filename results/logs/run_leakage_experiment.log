@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "C:\Users\oh532\Doubao\chats\2026-12-16\new-chat-1\src\run_leakage_experiment.py", line 68, in <module>
+    main()
+  File "C:\Users\oh532\Doubao\chats\2026-12-16\new-chat-1\src\run_leakage_experiment.py", line 46, in main
+    rows = run_cv(X, yv, pat, list(skf.split(X, yv)), "random_encounter_level")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\oh532\Doubao\chats\2026-12-16\new-chat-1\src\run_leakage_experiment.py", line 28, in run_cv
+    m = build_model("lgbm", X[tr], seed=RANDOM_STATE)
+                            ~^^^^
+  File "C:\Users\oh532\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\frame.py", line 4336, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\oh532\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\indexes\base.py", line 6557, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "C:\Users\oh532\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\indexes\base.py", line 6606, in _raise_if_missing
+    raise KeyError(f"None of [{key}] are in the [{axis_name}]")
+KeyError: "None of [Index([    1,     2,     4,     5,     6,     7,     8,     9,    10,    11,\n       ...\n       99326, 99327, 99328, 99330, 99331, 99332, 99333, 99334, 99336, 99337],\n      dtype='int64', length=79472)] are in the [columns]"

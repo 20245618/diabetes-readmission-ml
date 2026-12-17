@@ -1,0 +1,10 @@
+﻿item,count
+"出院去向为死亡/临终关怀 (11,13,14,19,20,21)",2423
+  其中 11=Expired,1642
+  其中 13/14=Hospice,771
+  其中 19/20/21=Expired/Hospice(Medicaid),10
+性别为 Unknown/Invalid,3
+"出院去向为 NULL/Not Mapped (18,25,26)",4680
+"入院类型为 Not Available/NULL/Not Mapped (5,6,8)",10396
+入院来源为 Not Available/NULL/Not Mapped,7067
+weight 缺失 (体重字段),98569

@@ -1,0 +1,83 @@
+{
+  "n_rows_raw": 101766,
+  "n_cols": 50,
+  "n_duplicate_encounter_id": 0,
+  "n_patients": 71518,
+  "patients_with_multiple_encounters": 16773,
+  "pct_patients_multiple_encounters": 0.23452837048015884,
+  "encounters_belonging_to_multi_encounter_patients": 47021,
+  "max_encounters_per_patient": 40,
+  "label_counts": {
+    "NO": 54864,
+    ">30": 35545,
+    "<30": 11357
+  },
+  "positive_rate_raw": 0.11159915885462728,
+  "n_excluded_death_hospice": 2423,
+  "n_excluded_gender_unknown": 3,
+  "n_rows_after_cleaning": 99340,
+  "positive_rate_after_cleaning": 0.1138916851218039,
+  "constant_or_near_constant_columns": [
+    {
+      "column": "chlorpropamide",
+      "top_value": "No",
+      "top_share": 0.9991549240414284
+    },
+    {
+      "column": "acetohexamide",
+      "top_value": "No",
+      "top_share": 0.9999901735353655
+    },
+    {
+      "column": "tolbutamide",
+      "top_value": "No",
+      "top_share": 0.9997739913134053
+    },
+    {
+      "column": "miglitol",
+      "top_value": "No",
+      "top_share": 0.999626594343887
+    },
+    {
+      "column": "troglitazone",
+      "top_value": "No",
+      "top_share": 0.9999705206060964
+    },
+    {
+      "column": "tolazamide",
+      "top_value": "No",
+      "top_share": 0.9996167678792524
+    },
+    {
+      "column": "examide",
+      "top_value": "No",
+      "top_share": 1.0
+    },
+    {
+      "column": "citoglipton",
+      "top_value": "No",
+      "top_share": 1.0
+    },
+    {
+      "column": "glipizide-metformin",
+      "top_value": "No",
+      "top_share": 0.9998722559597508
+    },
+    {
+      "column": "glimepiride-pioglitazone",
+      "top_value": "No",
+      "top_share": 0.9999901735353655
+    },
+    {
+      "column": "metformin-rosiglitazone",
+      "top_value": "No",
+      "top_share": 0.9999803470707309
+    },
+    {
+      "column": "metformin-pioglitazone",
+      "top_value": "No",
+      "top_share": 0.9999901735353655
+    }
+  ],
+  "n_missing_columns": 7
+}

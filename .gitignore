@@ -1,0 +1,20 @@
+# raw data (download with: python src/download_data.py)
+data/raw/
+
+# python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# office temp files
+~$*.docx
+~$*.pdf
+~$*.xlsx

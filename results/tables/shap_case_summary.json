@@ -1,0 +1,70 @@
+{
+  "model": "catboost",
+  "expected_value": -2.2172344777038853,
+  "predicted_risk": 0.8428482230326995,
+  "age": "[40-50)",
+  "gender": "Male",
+  "race": "Caucasian",
+  "top_contributions": [
+    {
+      "feature": "discharge_disposition_id",
+      "cn": "出院去向",
+      "value": "28",
+      "shap": 1.7208876645948994
+    },
+    {
+      "feature": "payer_code",
+      "cn": "支付方式",
+      "value": "Missing",
+      "shap": 0.8047328092360739
+    },
+    {
+      "feature": "medical_specialty",
+      "cn": "主治专科",
+      "value": "Missing",
+      "shap": 0.5070576864589842
+    },
+    {
+      "feature": "admission_source_id",
+      "cn": "入院来源",
+      "value": "7",
+      "shap": 0.13284505169374444
+    },
+    {
+      "feature": "insulin",
+      "cn": "胰岛素用量",
+      "value": "Steady",
+      "shap": 0.1234620402711923
+    },
+    {
+      "feature": "prior_inpatient_ratio",
+      "cn": "既往住院占比",
+      "value": "0.5",
+      "shap": 0.1188505471633216
+    },
+    {
+      "feature": "number_diagnoses",
+      "cn": "诊断个数",
+      "value": "6",
+      "shap": 0.10534734889358872
+    },
+    {
+      "feature": "race",
+      "cn": "种族",
+      "value": "Caucasian",
+      "shap": 0.10147359037516639
+    },
+    {
+      "feature": "admission_type_id",
+      "cn": "入院类型",
+      "value": "1",
+      "shap": 0.08993225028993179
+    },
+    {
+      "feature": "lab_test_pattern",
+      "cn": "检测组合",
+      "value": "none",
+      "shap": 0.05455547526482272
+    }
+  ]
+}
